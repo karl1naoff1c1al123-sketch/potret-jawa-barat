@@ -1,0 +1,73 @@
+{
+  "dataset_id": "jabar_2021_2025",
+  "title": "Dataset statistik 27 kabupaten/kota Jawa Barat",
+  "owner_claim": "BPS Jawa Barat",
+  "source_status": "unverified_exact_publication",
+  "source_url": "https://www.bps.go.id/",
+  "publication_title": "Belum terverifikasi",
+  "publication_url": null,
+  "period": {
+    "start_year": 2021,
+    "end_year": 2025
+  },
+  "release_year": null,
+  "extraction_date": null,
+  "local_file_modified_at": "2026-12-16T21:03:53",
+  "raw_file": "data/raw/jabar_2021_2025.csv",
+  "processed_file": "data/processed/jabar_2021_2025.csv",
+  "validation_log": "data/validation/jabar_2021_2025_validation.json",
+  "change_log": "data/logs/etl_changes.jsonl",
+  "geography_file": "Provinsi Jawa Barat-KAB_KOTA.geojson",
+  "indicators": {
+    "ipm": {
+      "title": "Indeks Pembangunan Manusia",
+      "unit": "poin",
+      "source_url": "https://www.bps.go.id/",
+      "publication_title": "Belum terverifikasi",
+      "publication_url": null,
+      "release_year": null,
+      "extraction_date": null,
+      "source_status": "unverified_exact_publication"
+    },
+    "pdrb": {
+      "title": "PDRB per Kapita",
+      "unit": "ribu rupiah",
+      "source_url": "https://www.bps.go.id/",
+      "publication_title": "Belum terverifikasi",
+      "publication_url": null,
+      "release_year": null,
+      "extraction_date": null,
+      "source_status": "unverified_exact_publication"
+    },
+    "kemiskinan": {
+      "title": "Persentase Penduduk Miskin",
+      "unit": "persen",
+      "source_url": "https://www.bps.go.id/",
+      "publication_title": "Belum terverifikasi",
+      "publication_url": null,
+      "release_year": null,
+      "extraction_date": null,
+      "source_status": "unverified_exact_publication"
+    },
+    "penduduk": {
+      "title": "Jumlah Penduduk",
+      "unit": "jiwa",
+      "source_url": "https://www.bps.go.id/",
+      "publication_title": "Belum terverifikasi",
+      "publication_url": null,
+      "release_year": null,
+      "extraction_date": null,
+      "source_status": "unverified_exact_publication"
+    }
+  },
+  "manual_review": {
+    "required": true,
+    "items": [
+      "Verifikasi URL dan judul publikasi untuk setiap indikator",
+      "Verifikasi tahun rilis dan tanggal ekstraksi",
+      "Tinjau 15 flag IQR PDRB per kapita",
+      "Tinjau 5 flag IQR penduduk",
+      "Konfirmasi satuan PDRB per kapita pada sumber resmi"
+    ]
+  }
+}

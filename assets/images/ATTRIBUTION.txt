@@ -1,0 +1,40 @@
+KREDIT FOTO LANDMARK
+
+Foto disimpan lokal dalam format WebP, diubah ukuran dan dikompresi untuk penggunaan
+di dashboard. Komposisi foto dapat dipotong melalui object-fit/background cover.
+
+1. gedung-sate.webp — Gedung Sate, Bandung
+   Fotografer: Gunawan Kartapranata
+   Sumber: https://commons.wikimedia.org/wiki/File:Gedung_Sate_Bandung.jpg
+   Lisensi: CC BY-SA 3.0
+   https://creativecommons.org/licenses/by-sa/3.0/
+
+2. monumen-perjuangan.webp — Monumen Perjuangan Rakyat Jawa Barat
+   Fotografer: RiskiAndikaS
+   Sumber: https://commons.wikimedia.org/wiki/File:Monumen_Perjuangan_Rakyat_Jawa_Barat.jpg
+   Lisensi: CC BY-SA 4.0
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+3. tugu-kujang.webp — Tugu Kujang, Bogor
+   Fotografer: Disundarideket
+   Sumber: https://commons.wikimedia.org/wiki/File:Tugu_Kujang,_the_landmark_of_the_rain_city;_Bogor.jpg
+   Lisensi: CC BY-SA 4.0
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+4. kawah-putih.webp — Kawah Putih, Ciwidey
+   Fotografer: Abdurrozaqf
+   Sumber: https://commons.wikimedia.org/wiki/File:Kawah_Putih_Ciwidey.jpg
+   Lisensi: CC BY-SA 4.0
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+5. keraton-kasepuhan.webp — Keraton Kasepuhan, Cirebon
+   Fotografer: Kondephy
+   Sumber: https://commons.wikimedia.org/wiki/File:Cirebon_Keraton_Kasepuhan.jpg
+   Lisensi: CC BY-SA 4.0
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+6. situ-gunung.webp — Jembatan Gantung Situ Gunung, Sukabumi
+   Fotografer: Afrogindahood
+   Sumber: https://commons.wikimedia.org/wiki/File:Situ_Gunung_Suspension_Bridge.jpg
+   Lisensi: CC BY-SA 4.0
+   https://creativecommons.org/licenses/by-sa/4.0/

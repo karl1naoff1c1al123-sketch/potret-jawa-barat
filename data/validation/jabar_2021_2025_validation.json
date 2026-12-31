@@ -1,0 +1,258 @@
+{
+  "generated_at": "2026-12-30T03:03:57.393504+00:00",
+  "raw_file": "data/raw/jabar_2021_2025.csv",
+  "processed_file": "data/processed/jabar_2021_2025.csv",
+  "raw_sha256": "5edcc9fe80449926f18b3a20af725a0d2e2247deb2c1422e6553ebabaffab031",
+  "processed_sha256": "522d962a3d77c8048476e88267508168b0de713024420835467acaf64a5718a0",
+  "raw_rows": 135,
+  "processed_rows": 135,
+  "row_count_preserved": true,
+  "values_unchanged": true,
+  "quality": {
+    "rows": 135,
+    "columns": 6,
+    "missing_by_column": {
+      "kab_kota": 0,
+      "tahun": 0,
+      "ipm": 0,
+      "pdrb": 0,
+      "kemiskinan": 0,
+      "penduduk": 0
+    },
+    "invalid_numeric_by_column": {
+      "tahun": 0,
+      "ipm": 0,
+      "pdrb": 0,
+      "kemiskinan": 0,
+      "penduduk": 0
+    },
+    "invalid_ranges": {
+      "ipm": 0,
+      "pdrb": 0,
+      "kemiskinan": 0,
+      "penduduk": 0,
+      "tahun": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_region_year": 0,
+    "blank_region_names": 0,
+    "normalized_names": 0,
+    "outlier_counts": {
+      "ipm": 0,
+      "pdrb": 15,
+      "kemiskinan": 0,
+      "penduduk": 5
+    },
+    "outlier_records": [
+      {
+        "kab_kota": "Bekasi",
+        "tahun": 2021,
+        "indikator": "pdrb",
+        "nilai": 108104.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Karawang",
+        "tahun": 2021,
+        "indikator": "pdrb",
+        "nilai": 98846.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Kota Bandung",
+        "tahun": 2021,
+        "indikator": "pdrb",
+        "nilai": 120710.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bogor",
+        "tahun": 2021,
+        "indikator": "penduduk",
+        "nilai": 5484150.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bekasi",
+        "tahun": 2022,
+        "indikator": "pdrb",
+        "nilai": 115085.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Karawang",
+        "tahun": 2022,
+        "indikator": "pdrb",
+        "nilai": 107455.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Kota Bandung",
+        "tahun": 2022,
+        "indikator": "pdrb",
+        "nilai": 132098.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bogor",
+        "tahun": 2022,
+        "indikator": "penduduk",
+        "nilai": 5556308.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bekasi",
+        "tahun": 2023,
+        "indikator": "pdrb",
+        "nilai": 121647.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Karawang",
+        "tahun": 2023,
+        "indikator": "pdrb",
+        "nilai": 115169.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Kota Bandung",
+        "tahun": 2023,
+        "indikator": "pdrb",
+        "nilai": 140144.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bogor",
+        "tahun": 2023,
+        "indikator": "penduduk",
+        "nilai": 5627021.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bekasi",
+        "tahun": 2024,
+        "indikator": "pdrb",
+        "nilai": 128693.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Karawang",
+        "tahun": 2024,
+        "indikator": "pdrb",
+        "nilai": 121298.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Kota Bandung",
+        "tahun": 2024,
+        "indikator": "pdrb",
+        "nilai": 147081.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bogor",
+        "tahun": 2024,
+        "indikator": "penduduk",
+        "nilai": 5682303.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bekasi",
+        "tahun": 2025,
+        "indikator": "pdrb",
+        "nilai": 136696.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Karawang",
+        "tahun": 2025,
+        "indikator": "pdrb",
+        "nilai": 130653.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Kota Bandung",
+        "tahun": 2025,
+        "indikator": "pdrb",
+        "nilai": 158495.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      },
+      {
+        "kab_kota": "Bogor",
+        "tahun": 2025,
+        "indikator": "penduduk",
+        "nilai": 5721618.0,
+        "review_status": "needs_manual_source_review",
+        "context": "Nilai lintas wilayah ditinjau per tahun dengan aturan IQR 1.5."
+      }
+    ],
+    "blocking_issues": [],
+    "is_valid": true,
+    "missing_from_map": [],
+    "extra_in_map": [],
+    "completeness": {
+      "expected_observations": 135,
+      "observed_observations": 135,
+      "missing_combinations": [],
+      "missing_combination_count": 0
+    },
+    "unit_consistency": {
+      "checks": {
+        "ipm": {
+          "unit": "poin",
+          "type_numeric": true,
+          "range_consistent": true,
+          "expected_metadata_present": true
+        },
+        "pdrb": {
+          "unit": "ribu rupiah",
+          "type_numeric": true,
+          "range_consistent": true,
+          "expected_metadata_present": true
+        },
+        "kemiskinan": {
+          "unit": "persen",
+          "type_numeric": true,
+          "range_consistent": true,
+          "expected_metadata_present": true
+        },
+        "penduduk": {
+          "unit": "jiwa",
+          "type_numeric": true,
+          "range_consistent": true,
+          "expected_metadata_present": true
+        }
+      },
+      "blocking_issues": [],
+      "is_valid": true
+    }
+  },
+  "provenance_status": "unverified_exact_publication",
+  "outlier_review_status": "unreviewed_manual_source_verification_required",
+  "changes": [
+    "Membaca data mentah tanpa mengubah nilai statistik.",
+    "Merapikan spasi pada nama kabupaten/kota.",
+    "Mengonversi kolom numerik ke tipe numerik yang sesuai.",
+    "Mengurutkan baris berdasarkan tahun lalu nama wilayah.",
+    "Menandai missing, duplikat, rentang, IQR outlier, dan mismatch peta."
+  ]
+}
