@@ -4347,105 +4347,105 @@
   },
   "active_dashboard_status": "Dashboard utama memakai empat seri prioritas BPS 2026 yang lulus validasi; seri tematik ditawarkan hanya pada periode dengan 27 nilai numerik. Dataset manual tetap diarsipkan dan digunakan halaman analisis lama.",
   "manual_dataset_archive_file": "data\\raw\\jabar_2021_2025.csv",
-  "manual_dataset_sha256": "5edcc9fe80449926f18b3a20af725a0d2e2247deb2c1422e6553ebabaffab031",
-  "observations_sha256": "2fdd3cf88ca9b75d70dd76d8869c01b74e52db1e3f6e32c8879c4b994f7b27bd",
-  "manual_comparison_sha256": "a001292b9695b4086ec9475afe25d2304c77b32287c27fa93c9b8eb153e0f060",
-  "cross_table_overlap_audit_sha256": "b1cc18a160bfcc2cea876fe6f3b750e78452fa063b656322762ea4ae7e653e39",
+  "manual_dataset_sha256": "b40f1f7c7a78a92a78641b3d37dfc288ea5c5dd7241407148e0c57889ec8ab8b",
+  "observations_sha256": "5a56ab4819b8accb02418a229ce66b439489680908a6b56d820cec996b8933b4",
+  "manual_comparison_sha256": "9c161b45830475424ab6181095fc2d477039e6b3aa4c9e50fd9acb661e1da67d",
+  "cross_table_overlap_audit_sha256": "c54b502fd62cf9a804b721c79e72217607d4d258245213904b58659aa9422594",
   "raw_extracted_files": {
     "data\\raw\\bps_2026\\table-3_1_1_population.csv": {
-      "sha256": "ccec7efd4ac7fc218fb92873dff20476d6d236b6dbedde8835710e6549a5bf4d",
+      "sha256": "10f19f8ddad9c563c7ac0e16ed1646ac756ce1741846d639fda90bb61511dd56",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-3_1_1_growth.csv": {
-      "sha256": "75c814a1a530756557dd221c9b4a0b00853d71025d954490e7633303ea7e1192",
+      "sha256": "34bf5fc6e6cc0ab3e8af08a49851cc5682f35e1c5232d4eabcad765db3a1ad76",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-3_1_1_distribution.csv": {
-      "sha256": "f41f55d50d67482717cb0c07e88e8eacb288009e310dcd75ef924802dee0eafc",
+      "sha256": "a01b1972573db29b75e89a9272fdd324ced058214b6c75eb01022d615db20055",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-3_1_1_density.csv": {
-      "sha256": "68dd94040ed43bbc0634ae1bf2c633ea403c964086f9a8453e99ce820161f2d5",
+      "sha256": "c4bcc6f76a0e55f67ad888540d0461fdf3013985147238ac5fed001a28906aaf",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-3_1_1_sex_ratio.csv": {
-      "sha256": "185ee5387aac802e5c347b6c3e9e7b293430dddd2f2daa058c47c235ad6c9849",
+      "sha256": "d918f258ec74026de66dabafc9f19c8d7ce8dbdb7db6bbc10023089854bff85d",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-3_1_3_population_by_sex.csv": {
-      "sha256": "0387dcb73cbe8cdda927e3021afaeb6296ad69c9442f11dc3d8bc18e2677abfa",
+      "sha256": "d70aaca9b7b2f58fe1a465d461b48ed77776bfedefbe1c721dd31c21b3c18492",
       "rows": 34
     },
     "data\\raw\\bps_2026\\table-3_2_16_unemployment_labor_force.csv": {
-      "sha256": "68899da4e7d3e2d8c2515d59547434fd1443fe5d719b00269ea1969db9478133",
+      "sha256": "37e55b8b90e0a4e322adc6ca9d67a1b14552f2ceb1a5af845de08002fc0ba2b2",
       "rows": 34
     },
     "data\\raw\\bps_2026\\table-4_2_5_health_complaints.csv": {
-      "sha256": "ccd3751c2cf503bff1ce5061e575b91f73fa3b586aa0ea7ca69788e7fa6fbf41",
+      "sha256": "78a9d5430582f81c683b3041e6eab617e2cf615c86071b0c784a3f46a1707b62",
       "rows": 32
     },
     "data\\raw\\bps_2026\\table-4_2_11_health_insurance.csv": {
-      "sha256": "c1a75a691cf77e4773ed40fbbe6f3d5564fa85b5d1fed56cfe9e06ebf0a6cbcc",
+      "sha256": "3dcb1d52885a8fb2107d4d504200663db10302febe7fd0b760bda9338a151f23",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-4_3_8_improved_sanitation.csv": {
-      "sha256": "d9bea621b5a70d798814b4b3c4965b0e7bbbf2e0c6ab7a7de0a49f5872661b9a",
+      "sha256": "5bd6161694ee33d746eab9b6924f6c411d0122186a47abbceb569fa87c06a765",
       "rows": 32
     },
     "data\\raw\\bps_2026\\table-4_3_9_improved_drinking_water.csv": {
-      "sha256": "4ff92a5389d6bf6b446f43b9fff2d8c57747030e0ec0fffe8977e09d114f2732",
+      "sha256": "a03acdc09e5f4682d65681ec9425cb4fa4d78f808826119365b46dd3d343d0f5",
       "rows": 32
     },
     "data\\raw\\bps_2026\\table-4_1_15_education_facilities.csv": {
-      "sha256": "cba1736f4989970a86faff9d8bdba7d7153fdd430f1977f0f54acff4867c7b4e",
+      "sha256": "cc13bae3b2cef16abb2072cf6ef9153693756563514bfd1162bc9189e76f3e26",
       "rows": 165
     },
     "data\\raw\\bps_2026\\table-4_2_1_health_facilities.csv": {
-      "sha256": "18bfea29a55e243f740c6083954362eb431682056f2e927a72d9a18ef1714b62",
+      "sha256": "8ff755b4fb76ad43a5b784ca6555d567e20fe8fbf0ee5cd153cf155fcd3d6839",
       "rows": 231
     },
     "data\\raw\\bps_2026\\table-4_6_1_provincial_poverty_series.csv": {
-      "sha256": "beb54abaffe14529fb6f0edb23e7136bdbd4bcbdf761082b3bb5952600d2b5b9",
+      "sha256": "1b54af044c62cdc6fdaa37373ff40c58e7ad368ef9b1639a5f3b3f70baf8c9a4",
       "rows": 40
     },
     "data\\raw\\bps_2026\\table-4_6_2_regional_poverty.csv": {
-      "sha256": "879ffdd7b6f594e7d9524706566bf61bdbd3cda49d3226e5827c331e14754290",
+      "sha256": "b12b54f98ebb1103aa57ec2f0317f4649b5261f3d89dacca9ffad2633945b2fe",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-4_6_5_human_development_index.csv": {
-      "sha256": "56ce30e961a6765d659594449bc3b8c7ac3ea4cf68bff516271f8309488e1bde",
+      "sha256": "5dcf0983bccc95762f01c381683d3c13906a0adc69c778bdbd8b21fe4918ff11",
       "rows": 32
     },
     "data\\raw\\bps_2026\\table-4_6_6_human_development_components.csv": {
-      "sha256": "3de9a64e1d5a147ff9110ac4ef3d6847a7e1cd87cdf0a78b35fc70189cf52009",
+      "sha256": "eb4e52ea2a671a06c38965d5d5c9d79c1d8b7b65f416503b33f6430e4f5662ac",
       "rows": 66
     },
     "data\\raw\\bps_2026\\table-5_5_10_eggs_and_milk.csv": {
-      "sha256": "2edb1efa7126864af1e70aa19e0e788e04eb9548845887dba4c13879eaa8fa2b",
+      "sha256": "5a24a65511ac7e47800c470497280c951362adb99e6cf8f6bb2a1be840c6f158",
       "rows": 99
     },
     "data\\raw\\bps_2026\\table-11_3_monthly_expenditure.csv": {
-      "sha256": "22902d763f6eb7335450efc6d65c37d37f77eb32562cef05add2cd76bf6d9cae",
+      "sha256": "31e566c04309acf5756f41548d9b17ef3307191bbf56cd22237f845a8b316d6c",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-11_4_expenditure_shares.csv": {
-      "sha256": "59401e28d8ec7ba6c5f25d9a06aebabf995a190de6ff624ce68d5d2d4c6892d1",
+      "sha256": "09cc2bcf98cd3ccc13c61df7c436bbc7f9e8aee3f8580afc70ca10cf34294abd",
       "rows": 33
     },
     "data\\raw\\bps_2026\\table-13_2_5_grdp_per_capita_current.csv": {
-      "sha256": "8668aafa996e707b19e9a3bd8b87339d659860db286473a8a98875f85f48e5d5",
+      "sha256": "33ad8cf85574bb40de191c174784ec275afc7319efe6d233f5789fd2082cabcb",
       "rows": 29
     },
     "data\\raw\\bps_2026\\table-13_2_6_grdp_per_capita_constant.csv": {
-      "sha256": "535cd6af5b40c7daa47f912dc396cca9d0e38de3a7423125c7a2ada1724cbb17",
+      "sha256": "92dcebb91e2dca9bb3f702ea2b802afbb262d4e3a1ece87d583e401e0e47a319",
       "rows": 29
     },
     "data\\raw\\bps_2026\\table-13_2_7_grdp_per_capita_growth.csv": {
-      "sha256": "03c055e075124a511625091f146337462da16c124b23aa672e905913b99b905e",
+      "sha256": "5295d2b290e4b879a94fe2f5dfac9a27c1024a3aafd3076027865b34ca7d0449",
       "rows": 29
     },
     "data\\raw\\bps_2026\\table-appendix_4_population_sex_ratio.csv": {
-      "sha256": "c0f27b1f8068ddf74df30144df7fc4b4ad393404c43c0a3680a88c2a797ecf1c",
+      "sha256": "e9d0f85359973ca9e1481ad83070f0ef1c6a59bc6e7b234110c5d6f4bc291dee",
       "rows": 30
     }
   }

@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import csv
-import hashlib
 import itertools
 import json
 import re
@@ -12,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 import pdfplumber
+from data_integrity import sha256_file
 
 
 ROOT = Path(__file__).resolve().parent
@@ -611,14 +611,6 @@ TABLE_SPECS: list[dict[str, Any]] = [
 ]
 
 
-def _sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as source:
-        for chunk in iter(lambda: source.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
 def _clean_cell(value: Any) -> str:
     if value is None:
         return ""
@@ -1047,7 +1039,7 @@ def extract_publications(write_outputs: bool = True) -> dict[str, Any]:
     for source_id, path in pdf_paths.items():
         if not path.is_file():
             raise FileNotFoundError(f"PDF sumber tidak ditemukan: {path}")
-        actual_hash = _sha256(path)
+        actual_hash = sha256_file(path)
         expected_hash = PUBLICATIONS[source_id]["sha256"]
         if actual_hash != expected_hash:
             raise ValueError(
@@ -1249,7 +1241,7 @@ def extract_publications(write_outputs: bool = True) -> dict[str, Any]:
             source_id: {
                 **metadata,
                 "local_file": str(Path("data") / "raw" / "bps_publications" / metadata["file_name"]),
-                "actual_sha256": _sha256(pdf_paths[source_id]),
+                "actual_sha256": sha256_file(pdf_paths[source_id]),
             }
             for source_id, metadata in PUBLICATIONS.items()
         },
@@ -1265,7 +1257,7 @@ def extract_publications(write_outputs: bool = True) -> dict[str, Any]:
             "Dataset manual tetap diarsipkan dan digunakan halaman analisis lama."
         ),
         "manual_dataset_archive_file": str(MANUAL_DATA_PATH.relative_to(ROOT)),
-        "manual_dataset_sha256": _sha256(MANUAL_DATA_PATH),
+        "manual_dataset_sha256": sha256_file(MANUAL_DATA_PATH),
     }
 
     if write_outputs:
@@ -1283,12 +1275,12 @@ def extract_publications(write_outputs: bool = True) -> dict[str, Any]:
             json.dumps(validation, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
-        manifest["observations_sha256"] = _sha256(OBSERVATIONS_PATH)
-        manifest["manual_comparison_sha256"] = _sha256(COMPARISON_PATH)
-        manifest["cross_table_overlap_audit_sha256"] = _sha256(OVERLAP_AUDIT_PATH)
+        manifest["observations_sha256"] = sha256_file(OBSERVATIONS_PATH)
+        manifest["manual_comparison_sha256"] = sha256_file(COMPARISON_PATH)
+        manifest["cross_table_overlap_audit_sha256"] = sha256_file(OVERLAP_AUDIT_PATH)
         manifest["raw_extracted_files"] = {
             str(path.relative_to(ROOT)): {
-                "sha256": _sha256(path),
+                "sha256": sha256_file(path),
                 "rows": len(raw_output[table_key]),
             }
             for table_key in raw_output

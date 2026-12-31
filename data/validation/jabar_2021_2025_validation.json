@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T03:03:57.393504+00:00",
+  "generated_at": "2026-12-31T08:50:16.468664+00:00",
   "raw_file": "data/raw/jabar_2021_2025.csv",
   "processed_file": "data/processed/jabar_2021_2025.csv",
-  "raw_sha256": "5edcc9fe80449926f18b3a20af725a0d2e2247deb2c1422e6553ebabaffab031",
-  "processed_sha256": "522d962a3d77c8048476e88267508168b0de713024420835467acaf64a5718a0",
+  "raw_sha256": "b40f1f7c7a78a92a78641b3d37dfc288ea5c5dd7241407148e0c57889ec8ab8b",
+  "processed_sha256": "8e78cc5df8b8d5df56485a7408b6048c4e1e67d689c334df5dcc3e3b9315cc2e",
   "raw_rows": 135,
   "processed_rows": 135,
   "row_count_preserved": true,

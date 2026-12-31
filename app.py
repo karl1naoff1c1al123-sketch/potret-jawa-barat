@@ -1,5 +1,4 @@
 import html
-import hashlib
 import json
 import os
 import base64
@@ -29,6 +28,7 @@ from analysis_utils import (
     fit_linear_regression,
     prepare_data,
 )
+from data_integrity import sha256_file
 
 st.set_page_config(
     page_title="Potret Jawa Barat | Dashboard Wilayah",
@@ -316,20 +316,12 @@ def load_data():
     expected_hash = validation.get("processed_sha256") if validation else None
     if not expected_hash:
         raise ValueError("Hash dataset olahan tidak tersedia pada log validasi.")
-    if _file_sha256(DATA_PATH) != expected_hash:
+    if sha256_file(DATA_PATH) != expected_hash:
         raise ValueError(
             "Hash dataset olahan tidak cocok dengan log validasi; "
             "data tidak dimuat."
         )
     return prepare_data(pd.read_csv(DATA_PATH))
-
-
-def _file_sha256(path):
-    digest = hashlib.sha256()
-    with open(path, "rb") as source:
-        for chunk in iter(lambda: source.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def load_bps_publication_bundle():
@@ -349,7 +341,7 @@ def load_bps_publication_bundle():
         expected_hash = manifest.get(hash_key)
         if not expected_hash:
             raise ValueError(f"Hash verifikasi {os.path.basename(path)} tidak tersedia.")
-        if _file_sha256(path) != expected_hash:
+        if sha256_file(path) != expected_hash:
             raise ValueError(
                 f"Hash {os.path.basename(path)} tidak cocok dengan provenance; "
                 "berkas tidak dimuat."

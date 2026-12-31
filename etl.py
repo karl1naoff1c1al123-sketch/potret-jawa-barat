@@ -7,7 +7,6 @@ simpan data olahan -> catat validasi dan riwayat perubahan.
 
 from __future__ import annotations
 
-import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,6 +19,7 @@ from analysis_utils import (
     compare_region_names,
     prepare_data,
 )
+from data_integrity import sha256_file
 
 
 ROOT = Path(__file__).resolve().parent
@@ -30,14 +30,6 @@ METADATA_PATH = ROOT / "data" / "provenance.json"
 VALIDATION_PATH = ROOT / "data" / "validation" / "jabar_2021_2025_validation.json"
 CHANGE_LOG_PATH = ROOT / "data" / "logs" / "etl_changes.jsonl"
 GEOJSON_PATH = ROOT / "Provinsi Jawa Barat-KAB_KOTA.geojson"
-
-
-def file_sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as source:
-        for chunk in iter(lambda: source.read(1024 * 1024), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def run_etl() -> dict[str, object]:
@@ -84,8 +76,8 @@ def run_etl() -> dict[str, object]:
     PROCESSED_PATH.parent.mkdir(parents=True, exist_ok=True)
     processed.to_csv(PROCESSED_PATH, index=False)
 
-    raw_hash = file_sha256(RAW_PATH)
-    processed_hash = file_sha256(PROCESSED_PATH)
+    raw_hash = sha256_file(RAW_PATH)
+    processed_hash = sha256_file(PROCESSED_PATH)
     generated_at = datetime.now(timezone.utc).isoformat()
     validation = {
         "generated_at": generated_at,
@@ -136,7 +128,7 @@ def run_etl() -> dict[str, object]:
         destination.write(json.dumps(change_record, ensure_ascii=False) + "\n")
 
     if LEGACY_RAW_PATH.exists():
-        legacy_hash = file_sha256(LEGACY_RAW_PATH)
+        legacy_hash = sha256_file(LEGACY_RAW_PATH)
         if legacy_hash != raw_hash:
             raise ValueError(
                 "Data mentah bawaan dan data legacy berbeda. "
